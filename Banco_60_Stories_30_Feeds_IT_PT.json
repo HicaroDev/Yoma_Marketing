@@ -1,0 +1,1220 @@
+{
+  "stories": [
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Inizia con calma",
+      "titlePT": "Comece com calma",
+      "bodyIT": "La tua pratica non è una gara.",
+      "bodyPT": "Sua prática não é uma competição.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Respira con naturalezza",
+      "titlePT": "Respire naturalmente",
+      "bodyIT": "Segui il ritmo del tuo corpo.",
+      "bodyPT": "Respeite o ritmo do seu corpo.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Non serve essere flessibili",
+      "titlePT": "Não precisa ser flexível",
+      "bodyIT": "Puoi cominciare dal tuo livello.",
+      "bodyPT": "Você pode começar no seu nível.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "La costanza conta",
+      "titlePT": "A constância importa",
+      "bodyIT": "Anche piccoli passi hanno valore.",
+      "bodyPT": "Pequenos passos também têm valor.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Ascolta il tuo corpo",
+      "titlePT": "Escute seu corpo",
+      "bodyIT": "Non forzare i movimenti.",
+      "bodyPT": "Não force os movimentos.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Prepara uno spazio per te",
+      "titlePT": "Reserve um espaço para você",
+      "bodyIT": "Metti da parte le distrazioni.",
+      "bodyPT": "Deixe as distrações de lado.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Scegli abiti comodi",
+      "titlePT": "Escolha roupas confortáveis",
+      "bodyIT": "La libertà di movimento è importante.",
+      "bodyPT": "Liberdade de movimento importa.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Prenditi il tuo tempo",
+      "titlePT": "Respeite seu tempo",
+      "bodyIT": "Ogni percorso ha il proprio ritmo.",
+      "bodyPT": "Cada percurso tem seu ritmo.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Ritrova la concentrazione",
+      "titlePT": "Recupere a concentração",
+      "bodyIT": "Dedica attenzione a un movimento alla volta.",
+      "bodyPT": "Concentre-se em um movimento de cada vez.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Fai domande",
+      "titlePT": "Faça perguntas",
+      "bodyIT": "Chiedere chiarimenti fa parte della pratica.",
+      "bodyPT": "Tirar dúvidas faz parte da prática.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Scopri il tappetino",
+      "titlePT": "Conheça o tapete",
+      "bodyIT": "Yoga e Pilates Mat partono anche dalle basi.",
+      "bodyPT": "Yoga e Pilates Mat também começam pelo básico.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Rilassa le spalle",
+      "titlePT": "Relaxe os ombros",
+      "bodyIT": "Osserva le tensioni senza forzarti.",
+      "bodyPT": "Observe tensões sem forçar.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Allenati con attenzione",
+      "titlePT": "Treine com atenção",
+      "bodyIT": "La qualità del movimento viene prima della velocità.",
+      "bodyPT": "A qualidade vem antes da velocidade.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Concediti una pausa",
+      "titlePT": "Faça uma pausa",
+      "bodyIT": "Fermarsi è parte dell’ascolto del corpo.",
+      "bodyPT": "Parar também é ouvir o corpo.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "titleIT": "Inizia oggi",
+      "titlePT": "Comece hoje",
+      "bodyIT": "Il primo passo è conoscere le attività.",
+      "bodyPT": "O primeiro passo é conhecer as atividades.",
+      "image": "ref_yoga"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Yoga è per principianti?",
+      "titlePT": "Yoga é para iniciantes?",
+      "bodyIT": "Chiedici quali lezioni sono disponibili.",
+      "bodyPT": "Pergunte quais aulas estão disponíveis.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Mat o Reformer?",
+      "titlePT": "Mat ou Reformer?",
+      "bodyIT": "Due modalità, strumenti differenti.",
+      "bodyPT": "Duas modalidades, recursos diferentes.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Cosa porto alla lezione?",
+      "titlePT": "O que levo à aula?",
+      "bodyIT": "Chiedi le indicazioni prima della visita.",
+      "bodyPT": "Peça orientações antes da visita.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Serve esperienza?",
+      "titlePT": "Preciso de experiência?",
+      "bodyIT": "Raccontaci il tuo livello e le tue esigenze.",
+      "bodyPT": "Conte seu nível e suas necessidades.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Come prenoto?",
+      "titlePT": "Como reservar?",
+      "bodyIT": "Contattaci per modalità e disponibilità.",
+      "bodyPT": "Fale conosco sobre horários e reservas.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Lezioni in coppia?",
+      "titlePT": "Aulas em dupla?",
+      "bodyIT": "Informati sulle opzioni Reformer.",
+      "bodyPT": "Conheça as opções de Reformer.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Quanto dura una lezione?",
+      "titlePT": "Quanto dura uma aula?",
+      "bodyIT": "Verifica la durata del corso scelto.",
+      "bodyPT": "Confira a duração da modalidade escolhida.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Quali attrezzi usiamo?",
+      "titlePT": "Quais acessórios usamos?",
+      "bodyIT": "Te li presentiamo nello studio.",
+      "bodyPT": "Vamos apresentá-los no estúdio.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Dove si trova Yoma Time?",
+      "titlePT": "Onde fica a Yoma Time?",
+      "bodyIT": "Siamo a Lumino, in Ticino.",
+      "bodyPT": "Estamos em Lumino, Ticino.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Domande frequenti",
+      "catPT": "Perguntas frequentes",
+      "titleIT": "Quale corso scegliere?",
+      "titlePT": "Qual modalidade escolher?",
+      "bodyIT": "Scrivi a Kristina per orientarti.",
+      "bodyPT": "Fale com Kristina para se orientar.",
+      "image": "studio_spazio"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Movimento consapevole",
+      "titlePT": "Movimento consciente",
+      "bodyIT": "Concentrati sulla qualità dei gesti.",
+      "bodyPT": "Concentre-se na qualidade dos movimentos.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Cos’è il Reformer?",
+      "titlePT": "O que é Reformer?",
+      "bodyIT": "Una macchina con molle regolabili.",
+      "bodyPT": "Um equipamento com molas ajustáveis.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Controllo e precisione",
+      "titlePT": "Controle e precisão",
+      "bodyIT": "Elementi importanti nella pratica Pilates.",
+      "bodyPT": "Elementos importantes na prática de Pilates.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Mobilità e ascolto",
+      "titlePT": "Mobilidade e percepção",
+      "bodyIT": "Un approccio attento alle possibilità individuali.",
+      "bodyPT": "Uma abordagem que respeita cada pessoa.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Yoga e respirazione",
+      "titlePT": "Yoga e respiração",
+      "bodyIT": "La pratica invita a osservare il respiro.",
+      "bodyPT": "A prática convida a observar a respiração.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Pilates Mat",
+      "titlePT": "Pilates Mat",
+      "bodyIT": "Esercizi sul tappetino, anche con piccoli attrezzi.",
+      "bodyPT": "Exercícios no tapete, também com acessórios.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Resistenze regolabili",
+      "titlePT": "Resistências ajustáveis",
+      "bodyIT": "Il Reformer permette diverse configurazioni.",
+      "bodyPT": "O Reformer permite diferentes configurações.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Ogni persona è diversa",
+      "titlePT": "Cada pessoa é diferente",
+      "bodyIT": "Il livello di partenza è individuale.",
+      "bodyPT": "O nível inicial é individual.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Domande sulla pratica",
+      "titlePT": "Dúvidas sobre a prática",
+      "bodyIT": "La curiosità è un buon punto di partenza.",
+      "bodyPT": "A curiosidade é um bom ponto de partida.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "titleIT": "Continuità e benessere",
+      "titlePT": "Constância e bem-estar",
+      "bodyIT": "Crea una routine sostenibile per te.",
+      "bodyPT": "Crie uma rotina sustentável para você.",
+      "image": "ref_pilates"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "Prima della lezione",
+      "titlePT": "Antes da aula",
+      "bodyIT": "Prepariamo lo spazio con cura.",
+      "bodyPT": "Preparamos o espaço com cuidado.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "I piccoli dettagli",
+      "titlePT": "Pequenos detalhes",
+      "bodyIT": "Un ambiente ordinato e accogliente.",
+      "bodyPT": "Um ambiente organizado e acolhedor.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "Il nostro spazio",
+      "titlePT": "Nosso espaço",
+      "bodyIT": "Scopri un angolo dello studio.",
+      "bodyPT": "Conheça um cantinho do estúdio.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "Attrezzi pronti",
+      "titlePT": "Acessórios preparados",
+      "bodyIT": "Tutto pronto per la pratica.",
+      "bodyPT": "Tudo pronto para a prática.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "Un momento con Kristina",
+      "titlePT": "Um momento com Kristina",
+      "bodyIT": "Dietro ogni lezione c’è preparazione.",
+      "bodyPT": "Por trás de cada aula há preparação.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "La sala Reformer",
+      "titlePT": "A sala de Reformer",
+      "bodyIT": "Uno sguardo agli attrezzi.",
+      "bodyPT": "Um olhar para os equipamentos.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "Atmosfera Yoma Time",
+      "titlePT": "Atmosfera Yoma Time",
+      "bodyIT": "Luce, movimento e tranquillità.",
+      "bodyPT": "Luz, movimento e tranquilidade.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Dietro le quinte",
+      "catPT": "Bastidores",
+      "titleIT": "La giornata nello studio",
+      "titlePT": "O dia no estúdio",
+      "bodyIT": "Piccoli momenti da condividere.",
+      "bodyPT": "Pequenos momentos para compartilhar.",
+      "image": "studio_dettaglio"
+    },
+    {
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "titleIT": "Scopri le attività",
+      "titlePT": "Conheça as atividades",
+      "bodyIT": "Scrivici per informazioni aggiornate.",
+      "bodyPT": "Peça informações atualizadas.",
+      "image": "studio_reformer"
+    },
+    {
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "titleIT": "Un momento per te",
+      "titlePT": "Um momento para você",
+      "bodyIT": "Conosci le proposte di Yoma Time.",
+      "bodyPT": "Conheça as propostas da Yoma Time.",
+      "image": "studio_reformer"
+    },
+    {
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "titleIT": "Vuoi provare Yoga?",
+      "titlePT": "Quer experimentar Yoga?",
+      "bodyIT": "Chiedi come iniziare.",
+      "bodyPT": "Pergunte como começar.",
+      "image": "studio_reformer"
+    },
+    {
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "titleIT": "Curioso del Reformer?",
+      "titlePT": "Curiosidade sobre Reformer?",
+      "bodyIT": "Informati sulle lezioni disponibili.",
+      "bodyPT": "Saiba quais aulas estão disponíveis.",
+      "image": "studio_reformer"
+    },
+    {
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "titleIT": "Massaggi e benessere",
+      "titlePT": "Massagens e bem-estar",
+      "bodyIT": "Scopri i trattamenti confermati.",
+      "bodyPT": "Conheça os tratamentos confirmados.",
+      "image": "studio_reformer"
+    },
+    {
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "titleIT": "Orari aggiornati",
+      "titlePT": "Horários atualizados",
+      "bodyIT": "Contattaci prima di prenotare.",
+      "bodyPT": "Entre em contato antes de reservar.",
+      "image": "studio_reformer"
+    },
+    {
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "titleIT": "Ti aspettiamo a Lumino",
+      "titlePT": "Esperamos você em Lumino",
+      "bodyIT": "Il primo passo è una conversazione.",
+      "bodyPT": "O primeiro passo é uma conversa.",
+      "image": "studio_reformer"
+    },
+    {
+      "catIT": "Ispirazione",
+      "catPT": "Inspiração",
+      "titleIT": "Il tempo per te",
+      "titlePT": "Um tempo para você",
+      "bodyIT": "Concediti una pausa nella tua giornata.",
+      "bodyPT": "Reserve uma pausa no seu dia.",
+      "image": "ref_nature"
+    },
+    {
+      "catIT": "Ispirazione",
+      "catPT": "Inspiração",
+      "titleIT": "Respira e rallenta",
+      "titlePT": "Respire e desacelere",
+      "bodyIT": "Non tutto deve essere fatto di fretta.",
+      "bodyPT": "Nem tudo precisa ser feito com pressa.",
+      "image": "ref_nature"
+    },
+    {
+      "catIT": "Ispirazione",
+      "catPT": "Inspiração",
+      "titleIT": "Un passo alla volta",
+      "titlePT": "Um passo de cada vez",
+      "bodyIT": "Segui il tuo percorso personale.",
+      "bodyPT": "Siga seu caminho pessoal.",
+      "image": "ref_nature"
+    },
+    {
+      "catIT": "Ispirazione",
+      "catPT": "Inspiração",
+      "titleIT": "Prenditi cura di te",
+      "titlePT": "Cuide de você",
+      "bodyIT": "Il benessere merita spazio nella routine.",
+      "bodyPT": "O bem-estar merece espaço na rotina.",
+      "image": "ref_nature"
+    },
+    {
+      "catIT": "Ispirazione",
+      "catPT": "Inspiração",
+      "titleIT": "Riscopri il movimento",
+      "titlePT": "Redescubra o movimento",
+      "bodyIT": "Trova il piacere di dedicarti del tempo.",
+      "bodyPT": "Encontre prazer em reservar um tempo para você.",
+      "image": "ref_nature"
+    },
+    {
+      "catIT": "Interattivi",
+      "catPT": "Interativos",
+      "titleIT": "Yoga o Pilates?",
+      "titlePT": "Yoga ou Pilates?",
+      "bodyIT": "Quale attività vorresti conoscere?",
+      "bodyPT": "Qual atividade você quer conhecer?",
+      "image": "ref_breath"
+    },
+    {
+      "catIT": "Interattivi",
+      "catPT": "Interativos",
+      "titleIT": "Hai mai provato il Reformer?",
+      "titlePT": "Já experimentou Reformer?",
+      "bodyIT": "Sì / Non ancora",
+      "bodyPT": "Sim / Ainda não",
+      "image": "ref_breath"
+    },
+    {
+      "catIT": "Interattivi",
+      "catPT": "Interativos",
+      "titleIT": "Mattina o sera?",
+      "titlePT": "Manhã ou noite?",
+      "bodyIT": "Quando preferisci dedicarti del tempo?",
+      "bodyPT": "Quando prefere reservar um tempo?",
+      "image": "ref_breath"
+    },
+    {
+      "catIT": "Interattivi",
+      "catPT": "Interativos",
+      "titleIT": "Consigli o backstage?",
+      "titlePT": "Dicas ou bastidores?",
+      "bodyIT": "Cosa vorresti vedere di più?",
+      "bodyPT": "O que gostaria de ver mais?",
+      "image": "ref_breath"
+    },
+    {
+      "catIT": "Interattivi",
+      "catPT": "Interativos",
+      "titleIT": "Una domanda per Kristina",
+      "titlePT": "Uma pergunta para Kristina",
+      "bodyIT": "Quale curiosità vorresti chiarire?",
+      "bodyPT": "Que dúvida gostaria de esclarecer?",
+      "image": "ref_breath"
+    }
+  ],
+  "feeds": [
+    {
+      "titleIT": "3 consigli per iniziare Yoga",
+      "titlePT": "3 dicas para começar Yoga",
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "image": "ref_yoga",
+      "slidesIT": [
+        "3 consigli per iniziare Yoga",
+        "Inizia con calma — La tua pratica non è una gara.",
+        "Respira con naturalezza — Segui il ritmo del tuo corpo.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "3 dicas para começar Yoga",
+        "Comece com calma — Sua prática não é uma competição.",
+        "Respire naturalmente — Respeite o ritmo do seu corpo.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "3 consigli per iniziare Yoga. 🌿 La tua pratica non è una gara. Segui il ritmo del tuo corpo. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "3 dicas para começar Yoga. 🌿 Sua prática não é uma competição. Respeite o ritmo do seu corpo. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Pilates Mat o Reformer?",
+      "titlePT": "Pilates Mat ou Reformer?",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "ref_pilates",
+      "slidesIT": [
+        "Pilates Mat o Reformer?",
+        "Non serve essere flessibili — Puoi cominciare dal tuo livello.",
+        "La costanza conta — Anche piccoli passi hanno valore.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Pilates Mat ou Reformer?",
+        "Não precisa ser flexível — Você pode começar no seu nível.",
+        "A constância importa — Pequenos passos também têm valor.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Pilates Mat o Reformer?. 🌿 Puoi cominciare dal tuo livello. Anche piccoli passi hanno valore. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Pilates Mat ou Reformer?. 🌿 Você pode começar no seu nível. Pequenos passos também têm valor. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Movimento consapevole",
+      "titlePT": "Movimento consciente",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "yoga_movimento",
+      "slidesIT": [
+        "Movimento consapevole",
+        "Ascolta il tuo corpo — Non forzare i movimenti.",
+        "Prepara uno spazio per te — Metti da parte le distrazioni.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Movimento consciente",
+        "Escute seu corpo — Não force os movimentos.",
+        "Reserve um espaço para você — Deixe as distrações de lado.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Movimento consapevole. 🌿 Non forzare i movimenti. Metti da parte le distrazioni. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Movimento consciente. 🌿 Não force os movimentos. Deixe as distrações de lado. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Conosci Kristina",
+      "titlePT": "Conheça Kristina",
+      "catIT": "Autorevolezza",
+      "catPT": "Autoridade",
+      "image": "kristina_reference",
+      "slidesIT": [
+        "Conosci Kristina",
+        "Scegli abiti comodi — La libertà di movimento è importante.",
+        "Prenditi il tuo tempo — Ogni percorso ha il proprio ritmo.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Conheça Kristina",
+        "Escolha roupas confortáveis — Liberdade de movimento importa.",
+        "Respeite seu tempo — Cada percurso tem seu ritmo.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Conosci Kristina. 🌿 La libertà di movimento è importante. Ogni percorso ha il proprio ritmo. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Conheça Kristina. 🌿 Liberdade de movimento importa. Cada percurso tem seu ritmo. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "3 motivi per scoprire Reformer",
+      "titlePT": "3 motivos para conhecer Reformer",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "studio_reformer",
+      "slidesIT": [
+        "3 motivi per scoprire Reformer",
+        "Ritrova la concentrazione — Dedica attenzione a un movimento alla volta.",
+        "Fai domande — Chiedere chiarimenti fa parte della pratica.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "3 motivos para conhecer Reformer",
+        "Recupere a concentração — Concentre-se em um movimento de cada vez.",
+        "Faça perguntas — Tirar dúvidas faz parte da prática.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "3 motivi per scoprire Reformer. 🌿 Dedica attenzione a un movimento alla volta. Chiedere chiarimenti fa parte della pratica. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "3 motivos para conhecer Reformer. 🌿 Concentre-se em um movimento de cada vez. Tirar dúvidas faz parte da prática. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Un momento di benessere",
+      "titlePT": "Um momento de bem-estar",
+      "catIT": "Benessere",
+      "catPT": "Bem-estar",
+      "image": "massaggio",
+      "slidesIT": [
+        "Un momento di benessere",
+        "Scopri il tappetino — Yoga e Pilates Mat partono anche dalle basi.",
+        "Rilassa le spalle — Osserva le tensioni senza forzarti.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Um momento de bem-estar",
+        "Conheça o tapete — Yoga e Pilates Mat também começam pelo básico.",
+        "Relaxe os ombros — Observe tensões sem forçar.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Un momento di benessere. 🌿 Yoga e Pilates Mat partono anche dalle basi. Osserva le tensioni senza forzarti. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Um momento de bem-estar. 🌿 Yoga e Pilates Mat também começam pelo básico. Observe tensões sem forçar. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Dentro Yoma Time",
+      "titlePT": "Por dentro da Yoma Time",
+      "catIT": "Studio",
+      "catPT": "Estúdio",
+      "image": "studio_spazio",
+      "slidesIT": [
+        "Dentro Yoma Time",
+        "Allenati con attenzione — La qualità del movimento viene prima della velocità.",
+        "Concediti una pausa — Fermarsi è parte dell’ascolto del corpo.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Por dentro da Yoma Time",
+        "Treine com atenção — A qualidade vem antes da velocidade.",
+        "Faça uma pausa — Parar também é ouvir o corpo.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Dentro Yoma Time. 🌿 La qualità del movimento viene prima della velocità. Fermarsi è parte dell’ascolto del corpo. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Por dentro da Yoma Time. 🌿 A qualidade vem antes da velocidade. Parar também é ouvir o corpo. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "La tua prima lezione",
+      "titlePT": "Sua primeira aula",
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "image": "accessori",
+      "slidesIT": [
+        "La tua prima lezione",
+        "Inizia oggi — Il primo passo è conoscere le attività.",
+        "Yoga è per principianti? — Chiedici quali lezioni sono disponibili.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Sua primeira aula",
+        "Comece hoje — O primeiro passo é conhecer as atividades.",
+        "Yoga é para iniciantes? — Pergunte quais aulas estão disponíveis.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "La tua prima lezione. 🌿 Il primo passo è conoscere le attività. Chiedici quali lezioni sono disponibili. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Sua primeira aula. 🌿 O primeiro passo é conhecer as atividades. Pergunte quais aulas estão disponíveis. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Una pausa per il tuo corpo",
+      "titlePT": "Uma pausa para seu corpo",
+      "catIT": "Benessere",
+      "catPT": "Bem-estar",
+      "image": "ref_breath",
+      "slidesIT": [
+        "Una pausa per il tuo corpo",
+        "Mat o Reformer? — Due modalità, strumenti differenti.",
+        "Cosa porto alla lezione? — Chiedi le indicazioni prima della visita.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Uma pausa para seu corpo",
+        "Mat ou Reformer? — Duas modalidades, recursos diferentes.",
+        "O que levo à aula? — Peça orientações antes da visita.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Una pausa per il tuo corpo. 🌿 Due modalità, strumenti differenti. Chiedi le indicazioni prima della visita. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Uma pausa para seu corpo. 🌿 Duas modalidades, recursos diferentes. Peça orientações antes da visita. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Prenota il tuo momento",
+      "titlePT": "Reserve seu momento",
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "image": "ref_studio",
+      "slidesIT": [
+        "Prenota il tuo momento",
+        "Serve esperienza? — Raccontaci il tuo livello e le tue esigenze.",
+        "Come prenoto? — Contattaci per modalità e disponibilità.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Reserve seu momento",
+        "Preciso de experiência? — Conte seu nível e suas necessidades.",
+        "Como reservar? — Fale conosco sobre horários e reservas.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Prenota il tuo momento. 🌿 Raccontaci il tuo livello e le tue esigenze. Contattaci per modalità e disponibilità. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Reserve seu momento. 🌿 Conte seu nível e suas necessidades. Fale conosco sobre horários e reservas. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Yoga: da dove iniziare?",
+      "titlePT": "Yoga: por onde começar?",
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "image": "ref_yoga",
+      "slidesIT": [
+        "Yoga: da dove iniziare?",
+        "Lezioni in coppia? — Informati sulle opzioni Reformer.",
+        "Quanto dura una lezione? — Verifica la durata del corso scelto.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Yoga: por onde começar?",
+        "Aulas em dupla? — Conheça as opções de Reformer.",
+        "Quanto dura uma aula? — Confira a duração da modalidade escolhida.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Yoga: da dove iniziare?. 🌿 Informati sulle opzioni Reformer. Verifica la durata del corso scelto. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Yoga: por onde começar?. 🌿 Conheça as opções de Reformer. Confira a duração da modalidade escolhida. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Le basi del Pilates Mat",
+      "titlePT": "Os fundamentos do Pilates Mat",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "ref_pilates",
+      "slidesIT": [
+        "Le basi del Pilates Mat",
+        "Quali attrezzi usiamo? — Te li presentiamo nello studio.",
+        "Dove si trova Yoma Time? — Siamo a Lumino, in Ticino.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Os fundamentos do Pilates Mat",
+        "Quais acessórios usamos? — Vamos apresentá-los no estúdio.",
+        "Onde fica a Yoma Time? — Estamos em Lumino, Ticino.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Le basi del Pilates Mat. 🌿 Te li presentiamo nello studio. Siamo a Lumino, in Ticino. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Os fundamentos do Pilates Mat. 🌿 Vamos apresentá-los no estúdio. Estamos em Lumino, Ticino. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Reformer da vicino",
+      "titlePT": "Reformer de perto",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "reformer",
+      "slidesIT": [
+        "Reformer da vicino",
+        "Quale corso scegliere? — Scrivi a Kristina per orientarti.",
+        "Movimento consapevole — Concentrati sulla qualità dei gesti.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Reformer de perto",
+        "Qual modalidade escolher? — Fale com Kristina para se orientar.",
+        "Movimento consciente — Concentre-se na qualidade dos movimentos.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Reformer da vicino. 🌿 Scrivi a Kristina per orientarti. Concentrati sulla qualità dei gesti. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Reformer de perto. 🌿 Fale com Kristina para se orientar. Concentre-se na qualidade dos movimentos. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Un minuto con Kristina",
+      "titlePT": "Um minuto com Kristina",
+      "catIT": "Autorevolezza",
+      "catPT": "Autoridade",
+      "image": "kristina_reference",
+      "slidesIT": [
+        "Un minuto con Kristina",
+        "Cos’è il Reformer? — Una macchina con molle regolabili.",
+        "Controllo e precisione — Elementi importanti nella pratica Pilates.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Um minuto com Kristina",
+        "O que é Reformer? — Um equipamento com molas ajustáveis.",
+        "Controle e precisão — Elementos importantes na prática de Pilates.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Un minuto con Kristina. 🌿 Una macchina con molle regolabili. Elementi importanti nella pratica Pilates. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Um minuto com Kristina. 🌿 Um equipamento com molas ajustáveis. Elementos importantes na prática de Pilates. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Come scegliere una lezione",
+      "titlePT": "Como escolher uma aula",
+      "catIT": "Consigli",
+      "catPT": "Dicas",
+      "image": "aula_yoga",
+      "slidesIT": [
+        "Come scegliere una lezione",
+        "Mobilità e ascolto — Un approccio attento alle possibilità individuali.",
+        "Yoga e respirazione — La pratica invita a osservare il respiro.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Como escolher uma aula",
+        "Mobilidade e percepção — Uma abordagem que respeita cada pessoa.",
+        "Yoga e respiração — A prática convida a observar a respiração.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Come scegliere una lezione. 🌿 Un approccio attento alle possibilità individuali. La pratica invita a osservare il respiro. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Como escolher uma aula. 🌿 Uma abordagem que respeita cada pessoa. A prática convida a observar a respiração. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "La qualità del movimento",
+      "titlePT": "A qualidade do movimento",
+      "catIT": "Autorevolezza",
+      "catPT": "Autoridade",
+      "image": "ref_training",
+      "slidesIT": [
+        "La qualità del movimento",
+        "Pilates Mat — Esercizi sul tappetino, anche con piccoli attrezzi.",
+        "Resistenze regolabili — Il Reformer permette diverse configurazioni.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "A qualidade do movimento",
+        "Pilates Mat — Exercícios no tapete, também com acessórios.",
+        "Resistências ajustáveis — O Reformer permite diferentes configurações.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "La qualità del movimento. 🌿 Esercizi sul tappetino, anche con piccoli attrezzi. Il Reformer permette diverse configurazioni. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "A qualidade do movimento. 🌿 Exercícios no tapete, também com acessórios. O Reformer permite diferentes configurações. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Attrezzi per il Pilates",
+      "titlePT": "Acessórios de Pilates",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "accessori",
+      "slidesIT": [
+        "Attrezzi per il Pilates",
+        "Ogni persona è diversa — Il livello di partenza è individuale.",
+        "Domande sulla pratica — La curiosità è un buon punto di partenza.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Acessórios de Pilates",
+        "Cada pessoa é diferente — O nível inicial é individual.",
+        "Dúvidas sobre a prática — A curiosidade é um bom ponto de partida.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Attrezzi per il Pilates. 🌿 Il livello di partenza è individuale. La curiosità è un buon punto di partenza. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Acessórios de Pilates. 🌿 O nível inicial é individual. A curiosidade é um bom ponto de partida. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Yoga e respirazione",
+      "titlePT": "Yoga e respiração",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "ref_breath",
+      "slidesIT": [
+        "Yoga e respirazione",
+        "Continuità e benessere — Crea una routine sostenibile per te.",
+        "Prima della lezione — Prepariamo lo spazio con cura.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Yoga e respiração",
+        "Constância e bem-estar — Crie uma rotina sustentável para você.",
+        "Antes da aula — Preparamos o espaço com cuidado.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Yoga e respirazione. 🌿 Crea una routine sostenibile per te. Prepariamo lo spazio con cura. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Yoga e respiração. 🌿 Crie uma rotina sustentável para você. Preparamos o espaço com cuidado. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "L’atmosfera dello studio",
+      "titlePT": "A atmosfera do estúdio",
+      "catIT": "Studio",
+      "catPT": "Estúdio",
+      "image": "studio_dettaglio",
+      "slidesIT": [
+        "L’atmosfera dello studio",
+        "I piccoli dettagli — Un ambiente ordinato e accogliente.",
+        "Il nostro spazio — Scopri un angolo dello studio.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "A atmosfera do estúdio",
+        "Pequenos detalhes — Um ambiente organizado e acolhedor.",
+        "Nosso espaço — Conheça um cantinho do estúdio.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "L’atmosfera dello studio. 🌿 Un ambiente ordinato e accogliente. Scopri un angolo dello studio. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "A atmosfera do estúdio. 🌿 Um ambiente organizado e acolhedor. Conheça um cantinho do estúdio. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "La preparazione di una lezione",
+      "titlePT": "A preparação de uma aula",
+      "catIT": "Studio",
+      "catPT": "Estúdio",
+      "image": "studio_accessori",
+      "slidesIT": [
+        "La preparazione di una lezione",
+        "Attrezzi pronti — Tutto pronto per la pratica.",
+        "Un momento con Kristina — Dietro ogni lezione c’è preparazione.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "A preparação de uma aula",
+        "Acessórios preparados — Tudo pronto para a prática.",
+        "Um momento com Kristina — Por trás de cada aula há preparação.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "La preparazione di una lezione. 🌿 Tutto pronto per la pratica. Dietro ogni lezione c’è preparazione. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "A preparação de uma aula. 🌿 Tudo pronto para a prática. Por trás de cada aula há preparação. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Massaggi: scopri le proposte",
+      "titlePT": "Massagens: conheça as opções",
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "image": "stanza_benessere",
+      "slidesIT": [
+        "Massaggi: scopri le proposte",
+        "La sala Reformer — Uno sguardo agli attrezzi.",
+        "Atmosfera Yoma Time — Luce, movimento e tranquillità.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Massagens: conheça as opções",
+        "A sala de Reformer — Um olhar para os equipamentos.",
+        "Atmosfera Yoma Time — Luz, movimento e tranquilidade.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Massaggi: scopri le proposte. 🌿 Uno sguardo agli attrezzi. Luce, movimento e tranquillità. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Massagens: conheça as opções. 🌿 Um olhar para os equipamentos. Luz, movimento e tranquilidade. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Il valore della costanza",
+      "titlePT": "O valor da constância",
+      "catIT": "Benessere",
+      "catPT": "Bem-estar",
+      "image": "ref_nature",
+      "slidesIT": [
+        "Il valore della costanza",
+        "La giornata nello studio — Piccoli momenti da condividere.",
+        "Scopri le attività — Scrivici per informazioni aggiornate.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "O valor da constância",
+        "O dia no estúdio — Pequenos momentos para compartilhar.",
+        "Conheça as atividades — Peça informações atualizadas.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Il valore della costanza. 🌿 Piccoli momenti da condividere. Scrivici per informazioni aggiornate. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "O valor da constância. 🌿 Pequenos momentos para compartilhar. Peça informações atualizadas. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Domande frequenti sul Reformer",
+      "titlePT": "Perguntas frequentes sobre Reformer",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "studio_reformer",
+      "slidesIT": [
+        "Domande frequenti sul Reformer",
+        "Un momento per te — Conosci le proposte di Yoma Time.",
+        "Vuoi provare Yoga? — Chiedi come iniziare.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Perguntas frequentes sobre Reformer",
+        "Um momento para você — Conheça as propostas da Yoma Time.",
+        "Quer experimentar Yoga? — Pergunte como começar.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Domande frequenti sul Reformer. 🌿 Conosci le proposte di Yoma Time. Chiedi come iniziare. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Perguntas frequentes sobre Reformer. 🌿 Conheça as propostas da Yoma Time. Pergunte como começar. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Un percorso su misura?",
+      "titlePT": "Uma experiência individual?",
+      "catIT": "Autorevolezza",
+      "catPT": "Autoridade",
+      "image": "ref_training",
+      "slidesIT": [
+        "Un percorso su misura?",
+        "Curioso del Reformer? — Informati sulle lezioni disponibili.",
+        "Massaggi e benessere — Scopri i trattamenti confermati.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Uma experiência individual?",
+        "Curiosidade sobre Reformer? — Saiba quais aulas estão disponíveis.",
+        "Massagens e bem-estar — Conheça os tratamentos confirmados.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Un percorso su misura?. 🌿 Informati sulle lezioni disponibili. Scopri i trattamenti confermati. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Uma experiência individual?. 🌿 Saiba quais aulas estão disponíveis. Conheça os tratamentos confirmados. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Un piccolo gesto per te",
+      "titlePT": "Um pequeno gesto por você",
+      "catIT": "Benessere",
+      "catPT": "Bem-estar",
+      "image": "ref_flowers",
+      "slidesIT": [
+        "Un piccolo gesto per te",
+        "Orari aggiornati — Contattaci prima di prenotare.",
+        "Ti aspettiamo a Lumino — Il primo passo è una conversazione.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Um pequeno gesto por você",
+        "Horários atualizados — Entre em contato antes de reservar.",
+        "Esperamos você em Lumino — O primeiro passo é uma conversa.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Un piccolo gesto per te. 🌿 Contattaci prima di prenotare. Il primo passo è una conversazione. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Um pequeno gesto por você. 🌿 Entre em contato antes de reservar. O primeiro passo é uma conversa. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Scopri il nostro spazio",
+      "titlePT": "Conheça nosso espaço",
+      "catIT": "Studio",
+      "catPT": "Estúdio",
+      "image": "ref_studio",
+      "slidesIT": [
+        "Scopri il nostro spazio",
+        "Il tempo per te — Concediti una pausa nella tua giornata.",
+        "Respira e rallenta — Non tutto deve essere fatto di fretta.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Conheça nosso espaço",
+        "Um tempo para você — Reserve uma pausa no seu dia.",
+        "Respire e desacelere — Nem tudo precisa ser feito com pressa.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Scopri il nostro spazio. 🌿 Concediti una pausa nella tua giornata. Non tutto deve essere fatto di fretta. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Conheça nosso espaço. 🌿 Reserve uma pausa no seu dia. Nem tudo precisa ser feito com pressa. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Lezioni individuali o in coppia",
+      "titlePT": "Aulas individuais ou em dupla",
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "image": "ref_pilates",
+      "slidesIT": [
+        "Lezioni individuali o in coppia",
+        "Un passo alla volta — Segui il tuo percorso personale.",
+        "Prenditi cura di te — Il benessere merita spazio nella routine.",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Aulas individuais ou em dupla",
+        "Um passo de cada vez — Siga seu caminho pessoal.",
+        "Cuide de você — O bem-estar merece espaço na rotina.",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Lezioni individuali o in coppia. 🌿 Segui il tuo percorso personale. Il benessere merita spazio nella routine. Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Aulas individuais ou em dupla. 🌿 Siga seu caminho pessoal. O bem-estar merece espaço na rotina. Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Movimento a ogni età?",
+      "titlePT": "Movimento em diferentes idades?",
+      "catIT": "Educazione",
+      "catPT": "Educação",
+      "image": "ref_yoga",
+      "slidesIT": [
+        "Movimento a ogni età?",
+        "Riscopri il movimento — Trova il piacere di dedicarti del tempo.",
+        "Yoga o Pilates? — Quale attività vorresti conoscere?",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Movimento em diferentes idades?",
+        "Redescubra o movimento — Encontre prazer em reservar um tempo para você.",
+        "Yoga ou Pilates? — Qual atividade você quer conhecer?",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Movimento a ogni età?. 🌿 Trova il piacere di dedicarti del tempo. Quale attività vorresti conoscere? Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Movimento em diferentes idades?. 🌿 Encontre prazer em reservar um tempo para você. Qual atividade você quer conhecer? Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Hai una domanda?",
+      "titlePT": "Você tem alguma pergunta?",
+      "catIT": "Autorevolezza",
+      "catPT": "Autoridade",
+      "image": "kristina_reference",
+      "slidesIT": [
+        "Hai una domanda?",
+        "Hai mai provato il Reformer? — Sì / Non ancora",
+        "Mattina o sera? — Quando preferisci dedicarti del tempo?",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Você tem alguma pergunta?",
+        "Já experimentou Reformer? — Sim / Ainda não",
+        "Manhã ou noite? — Quando prefere reservar um tempo?",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Hai una domanda?. 🌿 Sì / Non ancora Quando preferisci dedicarti del tempo? Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Você tem alguma pergunta?. 🌿 Sim / Ainda não Quando prefere reservar um tempo? Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    },
+    {
+      "titleIT": "Il tuo tempo inizia qui",
+      "titlePT": "Seu tempo começa aqui",
+      "catIT": "Prenotazioni",
+      "catPT": "Reservas",
+      "image": "yoga_movimento",
+      "slidesIT": [
+        "Il tuo tempo inizia qui",
+        "Consigli o backstage? — Cosa vorresti vedere di più?",
+        "Una domanda per Kristina — Quale curiosità vorresti chiarire?",
+        "Vuoi saperne di più? Scrivici per conoscere Yoma Time."
+      ],
+      "slidesPT": [
+        "Seu tempo começa aqui",
+        "Dicas ou bastidores? — O que gostaria de ver mais?",
+        "Uma pergunta para Kristina — Que dúvida gostaria de esclarecer?",
+        "Quer saber mais? Entre em contato e conheça a Yoma Time."
+      ],
+      "captionIT": "Il tuo tempo inizia qui. 🌿 Cosa vorresti vedere di più? Quale curiosità vorresti chiarire? Per conoscere le attività e le disponibilità a Lumino, contattaci. #YomaTime #Lumino #Ticino",
+      "captionPT": "Seu tempo começa aqui. 🌿 O que gostaria de ver mais? Que dúvida gostaria de esclarecer? Para conhecer as atividades e os horários em Lumino, fale conosco. #YomaTime #Lumino #Ticino"
+    }
+  ],
+  "reels": [
+    {
+      "titleIT": "Benvenuti da Yoma Time",
+      "titlePT": "Bem-vindos à Yoma Time",
+      "image": "kristina_reference",
+      "scriptIT": "Ciao, sono Kristina e ti do il benvenuto da Yoma Time, a Lumino. Ho creato questo spazio per dedicare attenzione al movimento e al benessere delle persone. Attraverso Yoga, Pilates e massaggi, desidero offrirti un momento tutto per te. Se vuoi conoscere le nostre attività, ti aspetto qui da Yoma Time!",
+      "scriptPT": "Olá, sou Kristina e dou as boas-vindas à Yoma Time, em Lumino. Criei este espaço para dedicar atenção ao movimento e ao bem-estar das pessoas. Com Yoga, Pilates e massagens, quero oferecer a você um momento só seu. Se quiser conhecer nossas atividades, espero você aqui na Yoma Time!"
+    },
+    {
+      "titleIT": "Che cos’è il Pilates Reformer?",
+      "titlePT": "O que é Pilates Reformer?",
+      "image": "studio_reformer",
+      "scriptIT": "Hai mai provato il Pilates Reformer? È una pratica che utilizza un attrezzo con molle e resistenze regolabili. Attraverso movimenti controllati possiamo lavorare sulla forza, sulla mobilità e sulla consapevolezza del corpo. Scrivimi per avere maggiori informazioni!",
+      "scriptPT": "Você já experimentou Pilates Reformer? É uma prática que usa um equipamento com molas e resistências ajustáveis. Com movimentos controlados podemos trabalhar força, mobilidade e consciência corporal. Fale comigo para saber mais!"
+    },
+    {
+      "titleIT": "Yoga per principianti",
+      "titlePT": "Yoga para iniciantes",
+      "image": "ref_yoga",
+      "scriptIT": "Vorresti iniziare Yoga, ma pensi di non essere abbastanza flessibile? Non preoccuparti! Non devi conoscere già le posizioni per cominciare. Ogni persona ha il proprio punto di partenza. Ascolta il corpo e rispetta i tuoi limiti. Ti aspetto da Yoma Time!",
+      "scriptPT": "Quer começar Yoga, mas acha que não tem flexibilidade suficiente? Não se preocupe! Você não precisa conhecer as posturas para começar. Cada pessoa tem seu ponto de partida. Escute seu corpo e respeite seus limites. Espero você na Yoma Time!"
+    },
+    {
+      "titleIT": "Un momento per te: i massaggi",
+      "titlePT": "Um momento para você: massagens",
+      "image": "massaggio",
+      "scriptIT": "Durante la settimana ci prendiamo cura di tante cose. E di noi stessi? Da Yoma Time trovi uno spazio dedicato al relax e al benessere. Concediti un momento per rallentare. Contattami per conoscere i trattamenti disponibili.",
+      "scriptPT": "Durante a semana cuidamos de tantas coisas. E de nós mesmos? Na Yoma Time você encontra um espaço dedicado ao relaxamento e bem-estar. Reserve um momento para desacelerar. Entre em contato para conhecer os tratamentos disponíveis."
+    },
+    {
+      "titleIT": "Scopri il nostro studio",
+      "titlePT": "Conheça nosso estúdio",
+      "image": "studio_spazio",
+      "scriptIT": "Oggi voglio accompagnarti a scoprire Yoma Time. Questo è il nostro spazio a Lumino, dedicato al movimento e al benessere. Qui puoi conoscere le attività di Yoga, Pilates e i nostri trattamenti. Ti aspettiamo!",
+      "scriptPT": "Hoje quero apresentar a Yoma Time. Este é nosso espaço em Lumino, dedicado ao movimento e ao bem-estar. Aqui você pode conhecer as atividades de Yoga, Pilates e nossos tratamentos. Esperamos você!"
+    },
+    {
+      "titleIT": "La tua prima lezione",
+      "titlePT": "Sua primeira aula",
+      "image": "aula_yoga",
+      "scriptIT": "Vorresti partecipare a una lezione da Yoma Time, ma non sai come iniziare? Contattaci e raccontaci quale attività ti interessa. Ti daremo le informazioni sulle modalità disponibili e su come prepararti. Il primo passo è semplicemente iniziare!",
+      "scriptPT": "Você gostaria de participar de uma aula na Yoma Time, mas não sabe como começar? Entre em contato e conte qual atividade interessa. Vamos explicar as modalidades disponíveis e como se preparar. O primeiro passo é simplesmente começar!"
+    }
+  ]
+}
